@@ -1,0 +1,10 @@
+name: pyroot-env
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - root
+  - notebook
+  - matplotlib
+  - numpy
+  - pandas
